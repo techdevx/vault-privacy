@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vault — Support</title>
+  <meta name="description" content="Support and contact for Vault, a local-first personal finance tracker." />
+  <style>
+    :root { --bg:#08090c; --card:#12141a; --text:#e9eef0; --muted:#9aa4a9; --accent:#34d399; --border:rgba(255,255,255,0.08); }
+    @media (prefers-color-scheme: light) {
+      :root { --bg:#f4f6f5; --card:#ffffff; --text:#14201b; --muted:#5c6a64; --accent:#059669; --border:rgba(20,50,38,0.10); }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--text);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 40px 22px 72px; }
+    .brand { display:flex; align-items:center; gap:12px; margin-bottom: 28px; }
+    .mark { width:40px; height:40px; }
+    h1 { font-size: 26px; margin: 0; letter-spacing:-0.02em; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding: 22px 24px; }
+    h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); margin: 30px 0 8px; }
+    h2:first-of-type { margin-top: 4px; }
+    a { color: var(--accent); }
+    ul { padding-left: 20px; } li { margin: 6px 0; }
+    strong { color: var(--text); }
+    .email { display:inline-block; margin-top:6px; font-weight:600; font-size:18px; }
+    footer { margin-top: 34px; color: var(--muted); font-size: 13px; text-align:center; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs><linearGradient id="j" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#059669"/></linearGradient></defs>
+        <path d="M5 8 L24 41 L43 8 L34 8 L24 28 L14 8 Z" fill="url(#j)" stroke="url(#j)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      </svg>
+      <h1>Vault — Support</h1>
+    </div>
+
+    <div class="card">
+      <h2>Contact us</h2>
+      <p>Need help, found a bug, or have a suggestion? We'd love to hear from you.</p>
+      <a class="email" href="mailto:chengyang.ong@techdevx.com">chengyang.ong@techdevx.com</a>
+      <p style="color:var(--muted); font-size:14px; margin-top:6px;">We aim to reply within a few business days.</p>
+
+      <h2>Quick answers</h2>
+      <ul>
+        <li><strong>Where is my data?</strong> Everything stays on your device. Vault has no accounts and no servers.</li>
+        <li><strong>How do I back up?</strong> Settings → Data &amp; backup → Export. You choose where the file goes; import restores it.</li>
+        <li><strong>App lock:</strong> Settings → App lock enables Face ID / Touch ID unlock.</li>
+        <li><strong>Prices look off or missing?</strong> Live stock/crypto prices come from public data feeds and can be delayed; for anything unpriced you can set a manual price on the holding.</li>
+        <li><strong>Deleting the app</strong> removes all its data from your device — export a backup first if you want to keep it.</li>
+      </ul>
+
+      <h2>Privacy</h2>
+      <p>See our <a href="/vault-privacy/">Privacy Policy</a>.</p>
+    </div>
+
+    <footer>© 2026 TechDevX · Vault</footer>
+  </main>
+</body>
+</html>
