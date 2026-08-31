@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Vault — Privacy Policy</title>
-  <meta name="description" content="Privacy policy for Vault, a local-first personal finance tracker. Your data stays on your device." />
+  <meta name="description" content="Privacy policy for Vault, a personal finance tracker. Financial data stays on your device; only account identity is used for sign-in." />
   <style>
     :root { --bg:#08090c; --card:#12141a; --text:#e9eef0; --muted:#9aa4a9; --accent:#34d399; --border:rgba(255,255,255,0.08); }
     @media (prefers-color-scheme: light) {
@@ -46,7 +46,7 @@
       </svg>
       <div>
         <h1>Vault — Privacy Policy</h1>
-        <p class="eff">Effective date: 2026-08-29</p>
+        <p class="eff">Effective date: 2026-08-31</p>
       </div>
     </div>
 
@@ -56,25 +56,44 @@
 
       <h2>Summary</h2>
       <ul>
-        <li>Vault is <strong>local‑first</strong>. Your financial data lives <strong>on your device</strong>, in the app’s local database. There are <strong>no user accounts and no Vault servers</strong> — we do not receive, store, or have access to your data.</li>
+        <li>Your <strong>financial data</strong> (accounts, transactions, investments, etc.) is <strong>local‑first</strong>: it lives <strong>on your device</strong> in the app’s local database and is <strong>never sent to our servers</strong>.</li>
+        <li>To sign in, Vault uses a <strong>TechDevX account service</strong> (auth.techdevx.com). Creating an account means we store your <strong>email address</strong>, your <strong>name</strong> (if provided), and either a <strong>securely hashed password</strong> or an identifier from the <strong>sign‑in provider</strong> you choose (Apple or Google). We never see your provider password.</li>
         <li>We do <strong>not</strong> use analytics, advertising, or third‑party tracking SDKs.</li>
-        <li>The app makes network requests only to fetch <strong>market prices and exchange rates</strong>. Those requests contain the <strong>ticker symbols and currency codes you track</strong> — not your holdings, balances, amounts, name, or any identifier.</li>
+        <li>Besides sign‑in, the app makes network requests only to fetch <strong>market prices and exchange rates</strong>, containing just the <strong>ticker symbols and currency codes you track</strong> — not your holdings, balances, amounts, or identity.</li>
       </ul>
 
+      <h2>Accounts &amp; sign‑in</h2>
+      <p>Vault requires an account so your data stays tied to you on your device. Authentication is provided by our account service at auth.techdevx.com. Depending on how you sign in, the account service stores:</p>
+      <ul>
+        <li><strong>Email address</strong> (all methods) and <strong>name</strong> (if you provide one).</li>
+        <li><strong>A securely hashed password</strong> — only if you use email/password sign‑up. We never store your password in plain text.</li>
+        <li><strong>A provider identifier</strong> — if you use <strong>Sign in with Apple</strong> or <strong>Google</strong>, we store the account identifier and basic profile info those providers return (e.g. email, name). We do not receive your Apple/Google password.</li>
+        <li><strong>Sessions</strong> — a session token is issued on sign‑in and stored on your device in the operating system’s secure storage (Keychain / Keystore) so you stay signed in.</li>
+      </ul>
+      <p>The account service sends you transactional emails when needed: email verification, magic sign‑in links, and password‑reset links. It does not send marketing email. Your financial data is <strong>not</strong> part of your account and is <strong>never uploaded</strong> to the account service — only the identity information above is.</p>
+
       <h2>Information stored on your device</h2>
-      <p>You can enter and the app stores locally: accounts, transactions, transfers, categories, tags, investment trades/holdings, recurring items, a display‑currency preference, an optional profile name and photo, and app settings (theme, app‑lock on/off). This data is kept in the app’s on‑device storage and is <strong>not transmitted to us</strong>.</p>
+      <p>You can enter and the app stores locally: accounts, transactions, transfers, categories, tags, investment trades/holdings, recurring items, a display‑currency preference, an optional profile name and photo, and app settings (theme, app‑lock on/off). This financial data is kept in the app’s on‑device storage (a separate local database per signed‑in account) and is <strong>not transmitted to us</strong>.</p>
 
       <h2>Information we collect</h2>
-      <p><strong>None.</strong> Vault has no backend and no accounts, so we do not collect, log, or receive your personal or financial information.</p>
+      <ul>
+        <li><strong>Account/identity data</strong> (email, name, hashed password or provider identifier, sessions) — via the account service described above, so you can sign in.</li>
+        <li><strong>Your financial data</strong> — <strong>not collected</strong>. It never leaves your device.</li>
+      </ul>
 
-      <h2>Third‑party services (market data &amp; exchange rates)</h2>
-      <p>To show live prices and convert between currencies, the app requests data from third parties. These requests are made <strong>directly from your device</strong> to the providers below and include only the symbols/currency codes needed — never your holdings, amounts, or identity:</p>
+      <h2>Third‑party services</h2>
+      <p><strong>Sign‑in providers</strong> (only if you choose them):</p>
+      <ul>
+        <li><strong>Sign in with Apple</strong> — Apple returns an identity token and (on first use) your name/email. Governed by Apple’s privacy policy.</li>
+        <li><strong>Google Sign‑In</strong> — Google returns your basic profile (email, name). Governed by Google’s privacy policy.</li>
+      </ul>
+      <p><strong>Market data &amp; exchange rates</strong> — made <strong>directly from your device</strong> to the providers below, including only the symbols/currency codes needed — never your holdings, amounts, or identity:</p>
       <ul>
         <li><strong>Yahoo Finance</strong> — stock/ETF quotes, price history, and dividend events (by ticker symbol).</li>
         <li><strong>CoinGecko</strong> — cryptocurrency prices (by coin identifier).</li>
         <li><strong>exchange‑rate data (fawazahmed0 currency‑api)</strong> — daily FX rates (by currency code).</li>
       </ul>
-      <p>We do not control these services. Their handling of requests is governed by their own privacy policies. Standard network metadata (such as your device’s IP address) is visible to them as with any internet request. If you never add investments or use a non‑default display currency, the app makes few or no such requests.</p>
+      <p>We do not control these services; their handling of requests is governed by their own privacy policies. Standard network metadata (such as your device’s IP address) is visible to them, and to the account service, as with any internet request.</p>
 
       <h2>Photos</h2>
       <p>If you choose to set a profile picture, the app uses your device’s photo picker to let you select or take a photo. The image is copied into the app’s local storage and used only as your in‑app avatar. It is <strong>not uploaded</strong> anywhere.</p>
@@ -86,16 +105,20 @@
       <p>Backup/export is <strong>user‑initiated</strong>. When you export, the app creates a file containing your data and hands it to your device’s share sheet, so <strong>you</strong> choose where it goes (e.g. Files, iCloud, or another app). We never receive exported files. Anyone you share a backup with can read it, so keep it private.</p>
 
       <h2>Data retention and deletion</h2>
-      <p>Your data remains on your device until you delete it in the app or uninstall Vault. Uninstalling removes the app’s local database and any stored profile image. Because we hold none of your data, there is nothing for us to delete on your behalf.</p>
+      <ul>
+        <li><strong>Financial data</strong> remains on your device until you delete it in the app or uninstall Vault.</li>
+        <li><strong>Your account</strong>: you can permanently delete it from <strong>Settings → Delete account</strong>. This removes your account and identity data from the account service and wipes that account’s local data from the device. Signing out alone keeps your account and on‑device data intact.</li>
+        <li>Uninstalling the app removes the local database and any stored profile image from the device (but does not delete your account on the service — use Delete account for that).</li>
+      </ul>
 
       <h2>Security</h2>
-      <p>Your data is protected by your device’s own security (passcode, biometrics, OS sandboxing) and, optionally, Vault’s App Lock. As with any app, keeping your device updated and locked is the best protection. Exported backup files are unencrypted — treat them as sensitive.</p>
+      <p>Your financial data is protected by your device’s own security (passcode, biometrics, OS sandboxing) and, optionally, Vault’s App Lock. Account credentials are transmitted over encrypted connections (TLS) and passwords are stored only as secure hashes by the account service. Exported backup files are unencrypted — treat them as sensitive.</p>
 
       <h2>Children</h2>
       <p>Vault is not directed to children under 13 (or the equivalent minimum age in your jurisdiction) and does not knowingly collect information from them.</p>
 
       <h2>Changes to this policy</h2>
-      <p>We may update this policy as the app evolves (for example, if optional cloud sync or accounts are added in the future). Material changes will be reflected here with a new effective date.</p>
+      <p>We may update this policy as the app evolves. Material changes will be reflected here with a new effective date.</p>
 
       <h2>Contact</h2>
       <p>Questions about this policy: <a href="mailto:chengyang.ong@techdevx.com">chengyang.ong@techdevx.com</a>.</p>
