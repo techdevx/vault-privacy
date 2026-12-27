@@ -1,8 +1,9 @@
 {
   "ios": {
-    "build": 12,
+    "build": 15,
     "version": "1.0.2",
     "minBuild": 0,
-    "url": "itms-beta://beta.itunes.apple.com/v1/app/6806527645"
+    "url": "itms-beta://beta.itunes.apple.com/v1/app/6806527645",
+    "notes": "Set up Apple Pay with one tap in Settings, Quick add. Updates now show in a popup, and you can check for them in Settings."
   }
 }
