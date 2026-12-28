@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Vault — Privacy Policy</title>
-  <meta name="description" content="Privacy policy for Vault, a personal finance tracker. Financial data stays on your device; only account identity is used for sign-in." />
+  <meta name="description" content="Privacy policy for Vault, a personal finance tracker: what stays on your device, what is sent when you use optional features, and how to delete your data." />
   <style>
     :root { --bg:#08090c; --card:#12141a; --text:#e9eef0; --muted:#9aa4a9; --accent:#34d399; --border:rgba(255,255,255,0.08); }
     @media (prefers-color-scheme: light) {
@@ -46,24 +46,24 @@
       </svg>
       <div>
         <h1>Vault — Privacy Policy</h1>
-        <p class="eff">Effective date: 2026-08-31</p>
+        <p class="eff">Effective date: 2026-12-28</p>
       </div>
     </div>
 
     <div class="card">
-      <p>Vault (“the app”, “we”, “us”) is a personal finance and net‑worth tracker developed by
-      TechDevX. This policy explains how the app handles your information.</p>
+      <p>Vault ("the app", "we", "us") is a personal finance and net‑worth tracker developed by TechDevX. This policy explains how the app handles your information.</p>
 
-      <h2>Summary</h2>
+      <h2>Summary (TL;DR)</h2>
       <ul>
-        <li>Your <strong>financial data</strong> (accounts, transactions, investments, etc.) is <strong>local‑first</strong>: it lives <strong>on your device</strong> in the app’s local database and is <strong>never sent to our servers</strong>.</li>
+        <li>Your <strong>financial data</strong> (accounts, transactions, investments, etc.) is <strong>stored on your device</strong> in the app’s local database. We don’t keep a copy.</li>
+        <li>It leaves your device only if you <strong>allow the optional AI features</strong> (Ask Vault and receipt scanning), <strong>send payments to TaxHacker</strong>, or <strong>export it yourself</strong>. The AI features send what each request needs to our server and on to <strong>Anthropic</strong>, the company behind the Claude AI model. They are <strong>off until you allow them</strong>.</li>
         <li>To sign in, Vault uses a <strong>TechDevX account service</strong> (auth.techdevx.com). Creating an account means we store your <strong>email address</strong>, your <strong>name</strong> (if provided), and either a <strong>securely hashed password</strong> or an identifier from the <strong>sign‑in provider</strong> you choose (Apple or Google). We never see your provider password.</li>
-        <li>We do <strong>not</strong> use analytics, advertising, or third‑party tracking SDKs.</li>
-        <li>Besides sign‑in, the app makes network requests only to fetch <strong>market prices and exchange rates</strong>, containing just the <strong>ticker symbols and currency codes you track</strong> — not your holdings, balances, amounts, or identity.</li>
+        <li>We do <strong>not</strong> use analytics, advertising, or tracking. If the app crashes, it can send a technical <strong>crash report</strong> without your financial records. You can turn this off.</li>
+        <li>The app also fetches <strong>market prices and exchange rates</strong> and checks for updates. Price and rate requests contain just the <strong>ticker symbols and currency codes you track</strong> — not your holdings, balances, amounts, or identity.</li>
       </ul>
 
       <h2>Accounts &amp; sign‑in</h2>
-      <p>Vault requires an account so your data stays tied to you on your device. Authentication is provided by our account service at auth.techdevx.com. Depending on how you sign in, the account service stores:</p>
+      <p>Vault requires an account so your data stays tied to you on your device. Authentication is provided by our account service at auth.techdevx.com (built on Better Auth). Depending on how you sign in, the account service stores:</p>
       <ul>
         <li><strong>Email address</strong> (all methods) and <strong>name</strong> (if you provide one).</li>
         <li><strong>A securely hashed password</strong> — only if you use email/password sign‑up. We never store your password in plain text.</li>
@@ -73,12 +73,44 @@
       <p>The account service sends you transactional emails when needed: email verification, magic sign‑in links, and password‑reset links. It does not send marketing email. Your financial data is <strong>not</strong> part of your account and is <strong>never uploaded</strong> to the account service — only the identity information above is.</p>
 
       <h2>Information stored on your device</h2>
-      <p>You can enter and the app stores locally: accounts, transactions, transfers, categories, tags, investment trades/holdings, recurring items, a display‑currency preference, an optional profile name and photo, and app settings (theme, app‑lock on/off). This financial data is kept in the app’s on‑device storage (a separate local database per signed‑in account) and is <strong>not transmitted to us</strong>.</p>
+      <p>You can enter and the app stores locally: accounts, transactions, transfers, categories, tags, investment trades/holdings, recurring items, a display‑currency preference, an optional profile name and photo, and app settings (theme, app‑lock on/off). This financial data is kept in the app’s on‑device storage (a separate local database per signed‑in account). It is not transmitted to us unless you use the AI features or TaxHacker, described below.</p>
+      <p><strong>Bank statements:</strong> when you import a PDF statement, it is read on your device. The file is not uploaded.</p>
+      <p><strong>Apple Pay quick add (iPhone, optional):</strong> if you set up the shortcut in Apple’s Shortcuts app, your iPhone passes the payment amount, shop name and card name to Vault after you pay. Vault never receives your card number. The details stay on your device, and nothing is saved until you tap Save. Vault remembers which account you chose for each card name.</p>
+
+      <h2>AI features (optional)</h2>
+      <p>Vault has two AI features: <strong>Ask Vault</strong>, which answers questions about your finances, and <strong>receipt scanning</strong>, which reads the details off a receipt photo. The first time you use either one, the app asks for your permission. If you don’t allow it, nothing is sent, and the rest of the app works as usual.</p>
+      <p><strong>What is sent</strong></p>
+      <ul>
+        <li><strong>Ask Vault:</strong> your question, the earlier messages in that chat, and the records needed to answer. Depending on the question, these can include account names, types and balances; transaction dates, amounts, merchants, categories, projects and tags; and investment holdings and their values.</li>
+        <li><strong>Receipt scanning:</strong> the receipt photo you choose to analyze.</li>
+        <li><strong>Both:</strong> your sign‑in session, so we can confirm it’s you and apply a daily usage limit.</li>
+      </ul>
+      <p><strong>Where it goes</strong></p>
+      <p>Requests go over an encrypted connection to our server (llm.techdevx.com), which passes the content to <strong>Anthropic</strong> to generate the answer. We don’t send Anthropic your email address or account ID. Names or other details that appear in your question, records or photo are included.</p>
+      <p><strong>How long it is kept</strong></p>
+      <ul>
+        <li><strong>We don’t store</strong> your questions, answers, financial records or receipt photos on our server. We keep a usage record for each request: your account ID, the time, the AI model and the amount of text processed. These records are deleted when you delete your account.</li>
+        <li><strong>Anthropic</strong> may keep request content for a limited period under its commercial terms, for example for safety monitoring. Under those terms it doesn’t use this content to train its models. See <a href="https://privacy.anthropic.com">Anthropic’s privacy information</a>.</li>
+        <li>Your chat history and saved receipt photos are stored on your device.</li>
+      </ul>
+      <p><strong>Turning it off:</strong> go to <strong>Settings → AI features</strong>. Nothing more is sent after that.</p>
+      <p>AI answers and scanned details can be wrong. They are for information only and are not financial advice.</p>
+
+      <h2>TaxHacker (optional)</h2>
+      <p>TaxHacker (taxhacker.techdevx.com) is a separate TechDevX service for preparing tax records. Vault contacts it only if you open the TaxHacker screen and choose to check or send payments. We then send the payments you selected: their dates, amounts, shop names, categories, notes, whether each is income or an expense, and its business share. We also send the project name and your sign‑in session, so we can confirm it’s you.</p>
+      <p>Payments you send are <strong>stored in your TaxHacker account</strong> so you can use them there. Deleting them in Vault, or deleting your Vault account, does not delete the copies in TaxHacker. Delete them in TaxHacker, or contact us and we’ll do it for you.</p>
+
+      <h2>Crash reports</h2>
+      <p>If Vault crashes, it can send a report so we can fix the problem. Reports are processed for us by <strong>Sentry</strong>, on servers in the United States. A report contains where in the code the app failed, the type of error, the app version, your phone model and system version, and technical details such as memory use. We remove error messages that could quote your records, and we don’t include your name, email, account ID, amounts, shops, account names or screenshots. Sentry works out an approximate location (such as your city) from your internet connection and keeps it with the report. The IP address itself is not kept.</p>
+      <p>Crash reports are on by default. To turn them off, go to <strong>Settings → Crash reports</strong>.</p>
 
       <h2>Information we collect</h2>
       <ul>
         <li><strong>Account/identity data</strong> (email, name, hashed password or provider identifier, sessions) — via the account service described above, so you can sign in.</li>
-        <li><strong>Your financial data</strong> — <strong>not collected</strong>. It never leaves your device.</li>
+        <li><strong>AI feature requests</strong>, only if you allow them. The content is processed to produce your answer and not stored by us. We keep the usage record described above.</li>
+        <li><strong>Payments you send to TaxHacker</strong>, only if you use it.</li>
+        <li><strong>Crash reports</strong>, unless you turn them off.</li>
+        <li><strong>Your financial data</strong> is otherwise <strong>not collected</strong>. It stays on your device.</li>
       </ul>
 
       <h2>Third‑party services</h2>
@@ -87,16 +119,20 @@
         <li><strong>Sign in with Apple</strong> — Apple returns an identity token and (on first use) your name/email. Governed by Apple’s privacy policy.</li>
         <li><strong>Google Sign‑In</strong> — Google returns your basic profile (email, name). Governed by Google’s privacy policy.</li>
       </ul>
+      <p><strong>Anthropic</strong> (only if you allow the AI features) processes your Ask Vault requests and receipt photos, as described under "AI features".</p>
+      <p><strong>Sentry</strong> (unless you turn crash reports off) processes crash reports, as described under "Crash reports".</p>
       <p><strong>Market data &amp; exchange rates</strong> — made <strong>directly from your device</strong> to the providers below, including only the symbols/currency codes needed — never your holdings, amounts, or identity:</p>
       <ul>
         <li><strong>Yahoo Finance</strong> — stock/ETF quotes, price history, and dividend events (by ticker symbol).</li>
         <li><strong>CoinGecko</strong> — cryptocurrency prices (by coin identifier).</li>
         <li><strong>exchange‑rate data (fawazahmed0 currency‑api)</strong> — daily FX rates (by currency code).</li>
       </ul>
+      <p><strong>Update check</strong> — when you open Vault (at most about once an hour) or tap Check for updates, it reads a small public file on <strong>GitHub Pages</strong> to see whether a newer version is available. The request contains no account or financial data.</p>
       <p>We do not control these services; their handling of requests is governed by their own privacy policies. Standard network metadata (such as your device’s IP address) is visible to them, and to the account service, as with any internet request.</p>
 
       <h2>Photos</h2>
       <p>If you choose to set a profile picture, the app uses your device’s photo picker to let you select or take a photo. The image is copied into the app’s local storage and used only as your in‑app avatar. It is <strong>not uploaded</strong> anywhere.</p>
+      <p>If you scan a receipt, the photo is saved on your device with the transaction. It is sent for analysis only when you tap <strong>Analyze with AI</strong> and have allowed the AI features.</p>
 
       <h2>Biometric authentication (Face ID / Touch ID)</h2>
       <p>If you enable App Lock, unlocking uses your device’s biometrics via the operating system. The app never accesses, sees, or stores your biometric data — authentication is handled entirely by the OS.</p>
@@ -107,7 +143,7 @@
       <h2>Data retention and deletion</h2>
       <ul>
         <li><strong>Financial data</strong> remains on your device until you delete it in the app or uninstall Vault.</li>
-        <li><strong>Your account</strong>: you can permanently delete it from <strong>Settings → Delete account</strong>. This removes your account and identity data from the account service and wipes that account’s local data from the device. Signing out alone keeps your account and on‑device data intact.</li>
+        <li><strong>Your account</strong>: you can permanently delete it from <strong>Settings → Delete account</strong>. This removes your account, identity data and AI usage records from our service, and wipes that account’s local data, including receipt photos, from the device. If you sign in without a password, we first email you a link to set one, to confirm it’s you. Payments you sent to TaxHacker are not removed. Signing out alone keeps your account and on‑device data intact.</li>
         <li>Uninstalling the app removes the local database and any stored profile image from the device (but does not delete your account on the service — use Delete account for that).</li>
       </ul>
 
