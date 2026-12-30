@@ -1,9 +1,9 @@
 {
   "ios": {
-    "build": 15,
+    "build": 18,
     "version": "1.0.2",
     "minBuild": 0,
     "url": "itms-beta://beta.itunes.apple.com/v1/app/6806527645",
-    "notes": "Set up Apple Pay with one tap in Settings, Quick add. Updates now show in a popup, and you can check for them in Settings."
+    "notes": "Repeating entries can now add themselves, and bills you already paid clear on their own. New: encrypted cloud backup, and Apple Pay cards linked to your accounts."
   }
 }
