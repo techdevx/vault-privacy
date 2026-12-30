@@ -46,7 +46,7 @@
       </svg>
       <div>
         <h1>Vault — Privacy Policy</h1>
-        <p class="eff">Effective date: 2026-12-28</p>
+        <p class="eff">Effective date: 2026-12-31</p>
       </div>
     </div>
 
@@ -55,8 +55,9 @@
 
       <h2>Summary (TL;DR)</h2>
       <ul>
-        <li>Your <strong>financial data</strong> (accounts, transactions, investments, etc.) is <strong>stored on your device</strong> in the app’s local database. We don’t keep a copy.</li>
-        <li>It leaves your device only if you <strong>allow the optional AI features</strong> (Ask Vault and receipt scanning), <strong>send payments to TaxHacker</strong>, or <strong>export it yourself</strong>. The AI features send what each request needs to our server and on to <strong>Anthropic</strong>, the company behind the Claude AI model. They are <strong>off until you allow them</strong>.</li>
+        <li>Your <strong>financial data</strong> (accounts, transactions, investments, etc.) is <strong>stored on your device</strong> in the app’s local database. We don’t keep a readable copy.</li>
+        <li>It leaves your device only if you <strong>allow the optional AI features</strong> (Ask Vault and receipt scanning), <strong>turn on cloud backup</strong>, <strong>send payments to TaxHacker</strong>, or <strong>export it yourself</strong>. The AI features send what each request needs to our server and on to <strong>Anthropic</strong>, the company behind the Claude AI model. They are <strong>off until you allow them</strong>.</li>
+        <li><strong>Cloud backup</strong> is off until you turn it on. Backups are <strong>encrypted on your phone</strong> with a recovery code that only you have, so we can’t read them.</li>
         <li>To sign in, Vault uses a <strong>TechDevX account service</strong> (auth.techdevx.com). Creating an account means we store your <strong>email address</strong>, your <strong>name</strong> (if provided), and either a <strong>securely hashed password</strong> or an identifier from the <strong>sign‑in provider</strong> you choose (Apple or Google). We never see your provider password.</li>
         <li>We do <strong>not</strong> use analytics, advertising, or tracking. If the app crashes, it can send a technical <strong>crash report</strong> without your financial records. You can turn this off.</li>
         <li>The app also fetches <strong>market prices and exchange rates</strong> and checks for updates. Price and rate requests contain just the <strong>ticker symbols and currency codes you track</strong> — not your holdings, balances, amounts, or identity.</li>
@@ -73,7 +74,7 @@
       <p>The account service sends you transactional emails when needed: email verification, magic sign‑in links, and password‑reset links. It does not send marketing email. Your financial data is <strong>not</strong> part of your account and is <strong>never uploaded</strong> to the account service — only the identity information above is.</p>
 
       <h2>Information stored on your device</h2>
-      <p>You can enter and the app stores locally: accounts, transactions, transfers, categories, tags, investment trades/holdings, recurring items, a display‑currency preference, an optional profile name and photo, and app settings (theme, app‑lock on/off). This financial data is kept in the app’s on‑device storage (a separate local database per signed‑in account). It is not transmitted to us unless you use the AI features or TaxHacker, described below.</p>
+      <p>You can enter and the app stores locally: accounts, transactions, transfers, categories, tags, investment trades/holdings, recurring items, a display‑currency preference, an optional profile name and photo, and app settings (theme, app‑lock on/off). This financial data is kept in the app’s on‑device storage (a separate local database per signed‑in account). It is not transmitted to us unless you use the AI features, cloud backup or TaxHacker, described below.</p>
       <p><strong>Bank statements:</strong> when you import a PDF statement, it is read on your device. The file is not uploaded.</p>
       <p><strong>Apple Pay quick add (iPhone, optional):</strong> if you set up the shortcut in Apple’s Shortcuts app, your iPhone passes the payment amount, shop name and card name to Vault after you pay. Vault never receives your card number. The details stay on your device, and nothing is saved until you tap Save. Vault remembers which account you chose for each card name.</p>
 
@@ -96,18 +97,25 @@
       <p><strong>Turning it off:</strong> go to <strong>Settings → AI features</strong>. Nothing more is sent after that.</p>
       <p>AI answers and scanned details can be wrong. They are for information only and are not financial advice.</p>
 
+      <h2>Cloud backup (optional)</h2>
+      <p>Cloud backup is off until you turn it on in <strong>Settings → Data &amp; backup</strong>. While it’s on, Vault saves a copy of your data about once a day when you open the app. The copy holds everything a backup file does, including your chat history with Ask Vault. Receipt photos are not included.</p>
+      <p><strong>Encryption:</strong> your phone encrypts the copy before sending it, with a key made from your <strong>recovery code</strong>. The code is created on your phone and stored in its secure storage. It is never sent to us. We can’t open your backups or recover the code. If you lose both your phone and the code, the backups can’t be opened by anyone.</p>
+      <p><strong>Where it is kept:</strong> the encrypted file goes through our server (llm.techdevx.com) and is stored for us by <strong>Cloudflare</strong>. Alongside it we can see your account ID, the date and the file size.</p>
+      <p><strong>How long:</strong> we keep one backup for each day you used it, up to the 14 most recent. <strong>Turn off and delete backups</strong> removes them all, and so does deleting your account.</p>
+
       <h2>TaxHacker (optional)</h2>
       <p>TaxHacker (taxhacker.techdevx.com) is a separate TechDevX service for preparing tax records. Vault contacts it only if you open the TaxHacker screen and choose to check or send payments. We then send the payments you selected: their dates, amounts, shop names, categories, notes, whether each is income or an expense, and its business share. We also send the project name and your sign‑in session, so we can confirm it’s you.</p>
       <p>Payments you send are <strong>stored in your TaxHacker account</strong> so you can use them there. Deleting them in Vault, or deleting your Vault account, does not delete the copies in TaxHacker. Delete them in TaxHacker, or contact us and we’ll do it for you.</p>
 
       <h2>Crash reports</h2>
-      <p>If Vault crashes, it can send a report so we can fix the problem. Reports are processed for us by <strong>Sentry</strong>, on servers in the United States. A report contains where in the code the app failed, the type of error, the app version, your phone model and system version, and technical details such as memory use. We remove error messages that could quote your records, and we don’t include your name, email, account ID, amounts, shops, account names or screenshots. Sentry works out an approximate location (such as your city) from your internet connection and keeps it with the report. The IP address itself is not kept.</p>
+      <p>If Vault crashes, it can send a report so we can fix the problem. Reports are processed for us by <strong>Sentry</strong>, on servers in the United States. A report contains where in the code the app failed, the type of error, the app version, your phone model and system version, technical details such as memory use, and your <strong>support ID</strong>. The support ID is a random code made on your phone. On its own it doesn’t tell us who you are. If you include it when you email us, we can find your crash reports. We remove error messages that could quote your records, and we don’t include your name, email, account ID, amounts, shops, account names or screenshots. Sentry works out an approximate location (such as your city) from your internet connection and keeps it with the report. The IP address itself is not kept.</p>
       <p>Crash reports are on by default. To turn them off, go to <strong>Settings → Crash reports</strong>.</p>
 
       <h2>Information we collect</h2>
       <ul>
         <li><strong>Account/identity data</strong> (email, name, hashed password or provider identifier, sessions) — via the account service described above, so you can sign in.</li>
         <li><strong>AI feature requests</strong>, only if you allow them. The content is processed to produce your answer and not stored by us. We keep the usage record described above.</li>
+        <li><strong>Encrypted cloud backups</strong>, only if you turn them on. We can’t read them.</li>
         <li><strong>Payments you send to TaxHacker</strong>, only if you use it.</li>
         <li><strong>Crash reports</strong>, unless you turn them off.</li>
         <li><strong>Your financial data</strong> is otherwise <strong>not collected</strong>. It stays on your device.</li>
@@ -120,6 +128,7 @@
         <li><strong>Google Sign‑In</strong> — Google returns your basic profile (email, name). Governed by Google’s privacy policy.</li>
       </ul>
       <p><strong>Anthropic</strong> (only if you allow the AI features) processes your Ask Vault requests and receipt photos, as described under "AI features".</p>
+      <p><strong>Cloudflare</strong> (only if you turn on cloud backup) stores your encrypted backups, as described under "Cloud backup".</p>
       <p><strong>Sentry</strong> (unless you turn crash reports off) processes crash reports, as described under "Crash reports".</p>
       <p><strong>Market data &amp; exchange rates</strong> — made <strong>directly from your device</strong> to the providers below, including only the symbols/currency codes needed — never your holdings, amounts, or identity:</p>
       <ul>
@@ -138,12 +147,12 @@
       <p>If you enable App Lock, unlocking uses your device’s biometrics via the operating system. The app never accesses, sees, or stores your biometric data — authentication is handled entirely by the OS.</p>
 
       <h2>Backups and data export</h2>
-      <p>Backup/export is <strong>user‑initiated</strong>. When you export, the app creates a file containing your data and hands it to your device’s share sheet, so <strong>you</strong> choose where it goes (e.g. Files, iCloud, or another app). We never receive exported files. Anyone you share a backup with can read it, so keep it private.</p>
+      <p>This section is about backup files you save yourself. For cloud backup, see above. When you export, the app creates a file containing your data and hands it to your device’s share sheet, so <strong>you</strong> choose where it goes (e.g. Files, iCloud, or another app). We never receive exported files. Anyone you share a backup with can read it, so keep it private.</p>
 
       <h2>Data retention and deletion</h2>
       <ul>
         <li><strong>Financial data</strong> remains on your device until you delete it in the app or uninstall Vault.</li>
-        <li><strong>Your account</strong>: you can permanently delete it from <strong>Settings → Delete account</strong>. This removes your account, identity data and AI usage records from our service, and wipes that account’s local data, including receipt photos, from the device. If you sign in without a password, we first email you a link to set one, to confirm it’s you. Payments you sent to TaxHacker are not removed. Signing out alone keeps your account and on‑device data intact.</li>
+        <li><strong>Your account</strong>: you can permanently delete it from <strong>Settings → Delete account</strong>. This removes your account, identity data, AI usage records and cloud backups from our service, and wipes that account’s local data, including receipt photos, from the device. If you sign in without a password, we first email you a link to set one, to confirm it’s you. Payments you sent to TaxHacker are not removed. Signing out alone keeps your account and on‑device data intact.</li>
         <li>Uninstalling the app removes the local database and any stored profile image from the device (but does not delete your account on the service — use Delete account for that).</li>
       </ul>
 
